@@ -1,0 +1,15 @@
+#!/usr/bin/php
+<?php declare(strict_types=1);
+
+require __DIR__ . '/vendor/autoload.php';
+
+$config = [];
+foreach (new RecursiveIteratorIterator(new RecursiveDirectoryIterator(__DIR__ . '/Config')) as $file) {
+    if ($file->isFile() && $file->getExtension() === 'php') {
+        $config[$file->getBasename('.php')] = include $file->getPathname();
+    }
+}
+
+$cli = new localzet\Console($config, false);
+$cli->installCommands(__DIR__ . '/Commands', 'CLI\\Commands');
+$cli->run();
