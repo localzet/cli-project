@@ -1,27 +1,27 @@
 {
-    "name": "localzet/cli-project",
-    "description": "localzet/cli-project",
-    "type": "project",
-    "require": {
-        "localzet/console": "^1.1"
-    },
-    "license": "AGPL-3.0-or-later",
-    "autoload": {
-        "psr-4": {
-            "CLI\\": ""
-        }
-    },
-    "authors": [
-        {
-            "role": "Developer",
-            "name": "Ivan Zorin",
-            "email": "creator@localzet.com",
-            "homepage": "https://github.com/localzet"
-        }
-    ],
-    "support": {
-        "email": "support@localzet.com",
-        "issues": "https://github.com/localzet/CliProject/issues",
-        "source": "https://github.com/localzet/CliProject"
+  "name": "localzet/cli-project",
+  "description": "localzet/cli-project",
+  "type": "project",
+  "require": {
+    "localzet/console": "^1.1"
+  },
+  "license": "AGPL-3.0-or-later",
+  "autoload": {
+    "psr-4": {
+      "CLI\\": ""
     }
+  },
+  "authors": [
+    {
+      "role": "Developer",
+      "name": "Ivan Zorin",
+      "email": "creator@localzet.com",
+      "homepage": "https://github.com/localzet"
+    }
+  ],
+  "support": {
+    "email": "support@localzet.com",
+    "issues": "https://github.com/localzet/CliProject/issues",
+    "source": "https://github.com/localzet/CliProject"
+  }
 }
